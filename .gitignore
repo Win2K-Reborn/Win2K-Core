@@ -1,0 +1,32 @@
+# Compiled binaries & build artifacts
+*.obj
+*.exp
+*.lib
+*.dll
+*.exe
+*.res
+*.pdb
+*.ilk
+*.idb
+*.rsp
+
+# Archives & installers (do not commit proprietary third-party binaries)
+*.7z
+*.zip
+*.rar
+*.msi
+*.cab
+*.dmp
+*.log
+
+# Output & temporary directories
+out/
+out_w7/
+src_w7/
+build/
+dist/
+Release_Vanilla2K/
+__pycache__/
+*.pyc
+.vscode/
+.vs/

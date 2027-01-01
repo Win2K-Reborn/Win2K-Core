@@ -1,0 +1,6 @@
+LIBRARY w2knt
+EXPORTS
+    NtOpenKeyedEvent
+    NtWaitForKeyedEvent
+    NtReleaseKeyedEvent
+    RtlCaptureContext
